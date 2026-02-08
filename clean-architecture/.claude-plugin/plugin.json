@@ -1,0 +1,9 @@
+{
+  "name": "clean-architecture",
+  "description": "Clean Architecture standards — domain, application, and infrastructure layer rules with feature design patterns",
+  "version": "1.0.0",
+  "author": {
+    "name": "Adi"
+  },
+  "license": "MIT"
+}

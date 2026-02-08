@@ -1,0 +1,9 @@
+{
+  "name": "lit-best-practices",
+  "description": "Lit web component performance optimization — 50+ prioritized rules across 6 categories",
+  "version": "1.0.0",
+  "author": {
+    "name": "Adi"
+  },
+  "license": "MIT"
+}

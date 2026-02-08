@@ -1,0 +1,9 @@
+{
+  "name": "python-quality",
+  "description": "Python code quality evaluation against 14 strict standards — imports, types, error handling, architecture",
+  "version": "1.0.0",
+  "author": {
+    "name": "Adi"
+  },
+  "license": "MIT"
+}

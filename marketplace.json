@@ -1,0 +1,30 @@
+{
+  "name": "adi-claude-plugins",
+  "description": "Reusable Claude Code plugins for architecture, code quality, and frontend development",
+  "plugins": [
+    {
+      "name": "clean-architecture",
+      "description": "Clean Architecture standards — domain, application, and infrastructure layer rules with feature design patterns",
+      "path": "./clean-architecture",
+      "version": "1.0.0"
+    },
+    {
+      "name": "business-module",
+      "description": "Create self-contained business modules with bounded contexts, facades, ports & adapters, and python-injector DI",
+      "path": "./business-module",
+      "version": "1.0.0"
+    },
+    {
+      "name": "lit-best-practices",
+      "description": "Lit web component performance optimization — 50+ prioritized rules across 6 categories",
+      "path": "./lit-best-practices",
+      "version": "1.0.0"
+    },
+    {
+      "name": "python-quality",
+      "description": "Python code quality evaluation against 14 strict standards — imports, types, error handling, architecture",
+      "path": "./python-quality",
+      "version": "1.0.0"
+    }
+  ]
+}
